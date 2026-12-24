@@ -1,0 +1,2 @@
+Project,Developer,Registration_Number,Dataset_Records,Number_of_Features,Accuracy,Precision_Macro,Recall_Macro,F1_Macro
+WellBeing AI,Epuri Jessie Keren,24BCA7896,1000,9,0.985,0.967741935483871,0.9940119760479043,0.9800296994213733
