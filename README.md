@@ -2,7 +2,6 @@
 ### AI-Powered Personal Health Monitoring and Lifestyle Recommendation System
 
 **Developed by:** Epuri Jessie Keren  
-**Registration Number:** 24BCA7896
 
 ## Overview
 WellBeing AI is a machine-learning-based health monitoring system designed to analyze lifestyle and health-related parameters and predict health-risk categories.
